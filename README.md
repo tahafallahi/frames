@@ -16,8 +16,8 @@ A forum site to talk, review and discuss movies and TV shows. It is my full-stac
 - Responsive design that works on phones as well as desktops. (kinda*)
 
 # Stack
-**Frontend:**Vite, React, TypeScript, React Query, React Router, shadcn/ui, Tailwind CSS, Motion, React Hook Form
-**Backend:**Express, Prisma, Postgres
+- **Frontend:** Vite, React, TypeScript, React Query, React Router, shadcn/ui, Tailwind CSS, Motion, React Hook Form
+- **Backend:** Express, Prisma, Postgres
 
 # Process
 I wanted to build this all from ground up by myself. So I made a user flow chart, a wire frame, and then turned it into a Figma design. After that I developed the backend and the fronted simultaneously, making each component in React, then implementing the required backend endpoints. 
